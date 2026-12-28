@@ -3,10 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Akshzz-16&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7aa2f7&icon_color=bb9af7&text_color=c0caf5" alt="GitHub Stats" height="165" />
-  
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akshzz-16&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7aa2f7&text_color=c0caf5" alt="Top Languages" height="165" />
-  
+  <img src="https://raw.githubusercontent.com/Akshzz-16/Akshzz-16/main/stats.svg" alt="Akshzz-16 Live Stats" width="100%" />
 </p>
 
 <h3 align="left">Akshzz-16@github:~$ ls skills/</h3>
