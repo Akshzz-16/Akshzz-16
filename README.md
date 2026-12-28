@@ -9,10 +9,6 @@
   
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Akshzz-16/Akshzz-16/main/snakee.gif" alt="Contribution Snake" width="100%" />
-</p>
-
 <h3 align="left">Akshzz-16@github:~$ ls skills/</h3>
 
 <p align="left">
