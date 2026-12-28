@@ -5,6 +5,23 @@
       <stop offset="50%" stop-color="#bb9af7" />
       <stop offset="100%" stop-color="#f7768e" />
     </linearGradient>
+
+    <!-- Scanner line glow & trail -->
+    <linearGradient id="scan-glow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7aa2f7" stop-opacity="0" />
+      <stop offset="50%" stop-color="#7aa2f7" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#7aa2f7" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="scan-trail" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7aa2f7" stop-opacity="0" />
+      <stop offset="100%" stop-color="#7aa2f7" stop-opacity="0.16" />
+    </linearGradient>
+
+    <!-- Clipped strictly to the ASCII portrait box -->
+    <clipPath id="portrait-clip">
+      <rect x="28" y="88" width="499" height="592" rx="6" />
+    </clipPath>
+
     <style>
       .ascii { font-family: 'Courier New', Consolas, Monaco, monospace; font-size: 7.5px; font-weight: bold; fill: url(#asciiGrad); white-space: pre; }
       .header { font-family: 'Courier New', Consolas, Monaco, monospace; font-size: 16px; font-weight: bold; fill: #7aa2f7; }
@@ -88,4 +105,19 @@
   <circle cx="1016" cy="668" r="5.5" fill="#7dcfff" />
   <circle cx="1034" cy="668" r="5.5" fill="#7aa2f7" />
   <circle cx="1052" cy="668" r="5.5" fill="#bb9af7" />
+
+  <!-- ASCII Portrait Scanner Line -->
+  <g clip-path="url(#portrait-clip)" pointer-events="none">
+    <g>
+      <rect x="28" y="-36" width="499" height="36" fill="url(#scan-trail)" />
+      <rect x="28" y="0" width="499" height="2" fill="url(#scan-glow)" />
+      <animateTransform
+        attributeName="transform"
+        type="translate"
+        from="0 88"
+        to="0 716"
+        dur="4s"
+        repeatCount="indefinite" />
+    </g>
+  </g>
 </svg>
