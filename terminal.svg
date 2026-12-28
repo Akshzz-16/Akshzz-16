@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 710" width="100%" height="100%">
+  <defs>
+    <linearGradient id="asciiGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7dcfff" />
+      <stop offset="50%" stop-color="#bb9af7" />
+      <stop offset="100%" stop-color="#f7768e" />
+    </linearGradient>
+    <style>
+      .ascii { font-family: 'Courier New', Consolas, Monaco, monospace; font-size: 7.5px; font-weight: bold; fill: url(#asciiGrad); white-space: pre; }
+      .header { font-family: 'Courier New', Consolas, Monaco, monospace; font-size: 16px; font-weight: bold; fill: #7aa2f7; }
+      .section { font-family: 'Courier New', Consolas, Monaco, monospace; font-size: 13px; font-weight: bold; fill: #565f89; }
+      .key { font-family: 'Courier New', Consolas, Monaco, monospace; font-size: 13.5px; font-weight: bold; fill: #bb9af7; }
+      .val { font-family: 'Courier New', Consolas, Monaco, monospace; font-size: 13.5px; fill: #c0caf5; }
+      .muted { font-family: 'Courier New', Consolas, Monaco, monospace; font-size: 12.5px; fill: #565f89; }
+      .titlebar { font-family: 'Courier New', Consolas, Monaco, monospace; font-size: 12.5px; fill: #a9b1d6; }
+      .prompt { font-family: 'Courier New', Consolas, Monaco, monospace; font-size: 12.5px; fill: #9ece6a; }
+    </style>
+  </defs>
+
+  
+  <rect x="0" y="0" width="1100" height="710" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="2" />
+
+  
+  <rect x="0" y="0" width="1100" height="38" rx="14" fill="#161b22" />
+  <rect x="0" y="24" width="1100" height="14" fill="#161b22" />
+  <line x1="0" y1="38" x2="1100" y2="38" stroke="#30363d" stroke-width="1" />
+
+  
+  <circle cx="22" cy="19" r="6" fill="#ff5f56" />
+  <circle cx="42" cy="19" r="6" fill="#ffbd2e" />
+  <circle cx="62" cy="19" r="6" fill="#27c93f" />
+  <text x="550" y="23" text-anchor="middle" class="titlebar">Akshzz-16@github ~ $ ./profile-scan --live</text>
+  <circle cx="1052" cy="19" r="4" fill="#9ece6a" />
+  <text x="1062" y="23" class="muted" style="font-size:11px;fill:#9ece6a;">LIVE</text>
+
+  
+  <rect x="20" y="54" width="515" height="636" rx="8" fill="#090c10" stroke="#21262d" stroke-width="1.5" />
+  <text x="34" y="72" class="muted" style="font-size:10.5px;">VISUAL_MAP // 107x72</text>
+  <line x1="20" y1="80" x2="535" y2="80" stroke="#21262d" stroke-width="1" />
+
+  
+  
+
+  
+
+  
+  <rect x="555" y="54" width="525" height="636" rx="8" fill="#090c10" stroke="#21262d" stroke-width="1.5" />
+  <text x="578" y="72" class="muted" style="font-size:10.5px;">SYSTEM_INFO</text>
+  <line x1="555" y1="80" x2="1080" y2="80" stroke="#21262d" stroke-width="1" />
+
+  
+  <text x="582" y="118" class="header">Akshzz-16@github</text>
+  <text x="582" y="136" class="muted">─────────────────────────────────────────────────</text>
+
+  
+  <text x="582" y="172" class="key">Handle:</text>     <text x="710" y="172" class="val">@Akshzz-16</text>
+  <text x="582" y="206" class="key">OS:</text>         <text x="710" y="206" class="val">GitHub Linux (2026)</text>
+  <text x="582" y="240" class="key">Role:</text>       <text x="710" y="240" class="val">Software Developer | Builder</text>
+  <text x="582" y="274" class="key">Focus:</text>      <text x="710" y="274" class="val">Full-Stack Dev, Automation &amp; Tools</text>
+  <text x="582" y="308" class="key">Languages:</text>  <text x="710" y="308" class="val">Python, JavaScript, HTML, CSS, Git</text>
+  <text x="582" y="342" class="key">Location:</text>   <text x="710" y="342" class="val">Pune, Maharashtra, India</text>
+
+  
+  <text x="582" y="394" class="section">- About</text>
+  <text x="582" y="422" class="val">Writing clean code, building practical</text>
+  <text x="582" y="446" class="val">projects, and shipping open-source tools.</text>
+
+  
+  <text x="582" y="498" class="section">- GitHub Stats</text>
+  <text x="582" y="528" class="key">Repositories:</text>  <text x="710" y="528" class="val">13 public</text>
+  <text x="840" y="528" class="key">Stars:</text>         <text x="920" y="528" class="val">4 earned</text>
+  <text x="582" y="560" class="key">Status:</text>        <text x="710" y="560" class="val">Building | Learning | Shipping</text>
+
+  
+  <text x="582" y="608" class="section">- Contact</text>
+  <text x="582" y="636" class="key">GitHub:</text>        <text x="710" y="636" class="val">github.com/Akshzz-16</text>
+
+  
+  <text x="582" y="672" class="prompt">Akshzz-16@github:~$</text>
+  <rect x="742" y="661" width="8" height="14" fill="#c0caf5">
+    <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite" />
+  </rect>
+
+  <circle cx="962" cy="668" r="5.5" fill="#f7768e" />
+  <circle cx="980" cy="668" r="5.5" fill="#e0af68" />
+  <circle cx="998" cy="668" r="5.5" fill="#9ece6a" />
+  <circle cx="1016" cy="668" r="5.5" fill="#7dcfff" />
+  <circle cx="1034" cy="668" r="5.5" fill="#7aa2f7" />
+  <circle cx="1052" cy="668" r="5.5" fill="#bb9af7" />
+</svg>
