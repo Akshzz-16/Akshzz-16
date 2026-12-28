@@ -2,7 +2,6 @@
   <style>
     .mono { font-family: 'Fira Code', 'JetBrains Mono', 'Courier New', monospace; font-size: 13.5px; }
     .path { fill: #7dcfff; font-weight: 600; }
-    .prompt-arrow { fill: #73daca; font-weight: bold; font-size: 15px; }
     .cmd { fill: #9ece6a; }
     .dir { fill: #7aa2f7; font-weight: 500; }
     .file { fill: #c0caf5; }
@@ -21,29 +20,25 @@
   <path d="M44 25 L50 19 L56 25 L54.5 25 L54.5 29.5 L51.2 29.5 L51.2 26.2 L48.8 26.2 L48.8 29.5 L45.5 29.5 L45.5 25 Z" fill="#7dcfff" />
   <text x="68" y="29" class="mono path">~/Akshzz-16/stats</text>
 
-  <!-- Command line: > ls -->
+  <!-- Command line: > ls -lh -->
   <path d="M18 46 L26 53 L18 60" fill="none" stroke="#73daca" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
   <text x="36" y="58" class="mono cmd">ls -lh</text>
 
   <!-- Column 1 -->
-  <!-- Folder icon: Public Repos -->
   <path d="M18 76 L24 76 L26 78.5 L34 78.5 L34 88 L18 88 Z" fill="#7aa2f7" />
   <text x="44" y="87" class="mono dir">public_repos/</text>
   <text x="172" y="87" class="mono file">8</text>
 
-  <!-- File icon: Total Stars -->
   <path d="M20 99 L29 99 L33 103 L33 113 L20 113 Z" fill="#c0caf5" />
   <text x="44" y="111" class="mono file">total_stars.log</text>
   <text x="172" y="111" class="mono dir">5</text>
 
   <!-- Column 2 -->
-  <!-- Folder icon: Top Languages -->
-  <path d="M310 76 L316 76 L318 78.5 L326 78.5 L326 88 L310 88 Z" fill="#7aa2f7" />
-  <text x="336" y="87" class="mono dir">top_languages/</text>
-  <text x="466" y="87" class="mono file">Python, JavaScript, HTML, Jupyter Notebook</text>
+  <path d="M270 76 L276 76 L278 78.5 L286 78.5 L286 88 L270 88 Z" fill="#7aa2f7" />
+  <text x="296" y="87" class="mono dir">top_languages/</text>
+  <text x="435" y="87" class="mono file">Python, JavaScript, HTML</text>
 
-  <!-- File icon: Last Sync -->
-  <path d="M312 99 L321 99 L325 103 L325 113 L312 113 Z" fill="#c0caf5" />
-  <text x="336" y="111" class="mono file">auto_sync.status</text>
-  <text x="466" y="111" class="mono muted">daily via github actions</text>
+  <path d="M272 99 L281 99 L285 103 L285 113 L272 113 Z" fill="#c0caf5" />
+  <text x="296" y="111" class="mono file">auto_sync.status</text>
+  <text x="450" y="111" class="mono muted">daily via github actions</text>
 </svg>
