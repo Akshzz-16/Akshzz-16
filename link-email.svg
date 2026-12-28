@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 36" width="260" height="36">
+  <style>
+    .mono { font-family: 'Fira Code', 'JetBrains Mono', 'Courier New', monospace; font-size: 13px; }
+    .file { fill: #c0caf5; }
+    .muted { fill: #565f89; font-size: 11px; }
+  </style>
+  <rect width="260" height="36" fill="#0d1117" />
+  <path d="M14 11 L23 11 L27 15 L27 25 L14 25 Z" fill="#f7768e" />
+  <text x="36" y="22" class="mono file">email.txt</text>
+  <text x="115" y="22" class="mono muted">you@email.com</text>
+</svg>
