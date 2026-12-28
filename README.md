@@ -5,7 +5,8 @@
 
 <!-- Animated Terminal Typing Banner (DevOps Focus) -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2800&pause=900&color=7AA2F7&center=true&vCenter=true&width=720&lines=Akshzz-16%40github%3A~%24+DevOps+Enthusiast+%26+Builder;Akshzz-16%40github%3A~%24+Fresher+breaking+into+DevOps;Akshzz-16%40github%3A~%24+Automating+workflows+%26+CI%2FCD+pipelines;Akshzz-16%40github%3A~%24+Learning+Linux%2C+Docker+%26+Cloud+daily" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=1&pause=999999&color=7AA2F7&center=false&vCenter=true&width=195&height=28&lines=Akshzz-16%40github%3A~%24" align="middle" alt="prompt" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=2600&pause=900&color=7AA2F7&center=false&vCenter=true&width=420&height=28&lines=DevOps+Enthusiast+%26+Builder;Fresher+breaking+into+DevOps;Automating+workflows+%26+CI%2FCD+pipelines;Learning+Linux%2C+Docker+%26+Cloud+daily" align="middle" alt="Typing SVG" />
 </p>
 
 <!-- Zero-Downtime Local Stats Card -->
