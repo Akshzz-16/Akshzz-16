@@ -80,7 +80,7 @@ with open("stats.svg", "w", encoding="utf-8") as f:
     f.write(svg)
 
 # Update terminal.svg using the exact same fetched stats
-with open("terminal.template.svg", "r", encoding="utf-8") as f:
+with open("terminal.svg", "r", encoding="utf-8") as f:
     terminal_svg = f.read()
 
 terminal_svg = (
