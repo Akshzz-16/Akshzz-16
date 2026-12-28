@@ -85,8 +85,8 @@
 
   
   <text x="582" y="498" class="section">- GitHub Stats</text>
-  <text x="582" y="528" class="key">Repositories:</text>  <text x="710" y="528" class="val">13 public</text>
-  <text x="840" y="528" class="key">Stars:</text>         <text x="920" y="528" class="val">4 earned</text>
+  <text x="582" y="528" class="key">Repositories:</text>  <text x="710" y="528" class="val">{{PUBLIC_REPOS}} public</text>
+  <text x="840" y="528" class="key">Stars:</text>         <text x="920" y="528" class="val">{{TOTAL_STARS}} earned</text>
   <text x="582" y="560" class="key">Status:</text>        <text x="710" y="560" class="val">Building | Learning | Shipping</text>
 
   
