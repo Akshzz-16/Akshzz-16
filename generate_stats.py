@@ -78,3 +78,16 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 132" width="1
 
 with open("stats.svg", "w", encoding="utf-8") as f:
     f.write(svg)
+
+# Update terminal.svg using the exact same fetched stats
+with open("terminal.template.svg", "r", encoding="utf-8") as f:
+    terminal_svg = f.read()
+
+terminal_svg = (
+    terminal_svg
+    .replace("{{PUBLIC_REPOS}}", str(public_repos))
+    .replace("{{TOTAL_STARS}}", str(total_stars))
+)
+
+with open("terminal.svg", "w", encoding="utf-8") as f:
+    f.write(terminal_svg)
