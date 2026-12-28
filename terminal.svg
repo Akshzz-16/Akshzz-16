@@ -36,6 +36,7 @@
   
   <rect x="20" y="54" width="515" height="636" rx="8" fill="#090c10" stroke="#21262d" stroke-width="1.5" />
   <text x="34" y="72" class="muted" style="font-size:10.5px;">VISUAL_MAP // 107x72</text>
+  <image href="https://raw.githubusercontent.com/Akshzz-16/Akshzz-16/main/ascii-art.svg" x="28" y="88" width="499" height="592" preserveAspectRatio="xMidYMid meet" />
   <line x1="20" y1="80" x2="535" y2="80" stroke="#21262d" stroke-width="1" />
 
   
